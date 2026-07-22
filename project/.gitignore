@@ -1,0 +1,3 @@
+# Python build artifacts (regenerated on run; excluded from the deliverable)
+__pycache__/
+*.pyc
